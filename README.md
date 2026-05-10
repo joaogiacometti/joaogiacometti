@@ -1,12 +1,6 @@
 ## Sobre mim
 
-Desenvolvedor Full Stack com foco em Back-End, com mais de 3 anos de experiência em desenvolvimento web.
-
-Atuação principal com .NET e C#, desenvolvendo APIs REST escaláveis e de alta performance. Experiência também no desenvolvimento de interfaces modernas utilizando Next.js.
-
-Experiência com arquitetura orientada a eventos, mensageria com Azure Service Bus, estratégias de cache e integrações com AWS (S3, EC2). Implementação de testes automatizados, aplicação de DDD e boas práticas de modelagem de domínio.
-
-Vivência com Docker, Git e metodologias ágeis (Scrum e Kanban).
+Desenvolvedor Full Stack com mais de 3 anos de experiência no desenvolvimento de aplicações web, APIs REST e soluções escaláveis. Atuação com .NET, C#, Next.js, bancos de dados relacionais, Docker, Git, testes automatizados e integração com serviços em cloud, incluindo AWS e Azure. Experiência em ambientes ágeis, colaborando no desenvolvimento, manutenção e evolução de sistemas web.
 
 ## Tecnologias & Ferramentas
 
